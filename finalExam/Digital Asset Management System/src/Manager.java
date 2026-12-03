@@ -13,6 +13,9 @@ public class Manager {
         int aiCnt = studentsAssets[3];
 
         //디지털 자산 돌려주기
+
+        //시험 중 판단 코드 작성해야함.
+
         student.setCurrentDeviceNum(-phoneCnt, -tabletCnt, -laptopCnt, -aiCnt);
     }
 }
