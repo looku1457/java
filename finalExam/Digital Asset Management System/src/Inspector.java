@@ -1,9 +1,11 @@
 public class Inspector {
+    //압수 한 디지털 자산
     int totalPhoneCnt = 0;
     int totalTabletCnt = 0;
     int totalLaptopCnt = 0;
     int totalAiCnt = 0;
 
+    //압수
     public void confiscate(Student student) {
         int[] devices = student.getCurrentDeviceNum();
         student.setCurrentDeviceNum(devices[0], devices[1], devices[2], devices[3]);

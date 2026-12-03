@@ -11,5 +11,6 @@ public class Main {
         inspector1.confiscate(student1);
         int[] devices2 = student1.getCurrentDeviceNum();
         System.out.println(devices2[0]);
+
     }
 }

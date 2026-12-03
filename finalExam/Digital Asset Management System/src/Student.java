@@ -1,16 +1,19 @@
 public class Student {
-    boolean hasPhone;
-    boolean hasTablet;
-    boolean hasLaptop;
-    boolean hasAi;
-    int phoneCnt;
-    int tabletCnt;
-    int laptopCnt;
-    int aiCnt;
-    int currentPhoneCnt;
-    int currentTabletCnt;
-    int currentLaptopCnt;
-    int currentAiCnt;
+    //소유 여부
+    private boolean hasPhone;
+    private boolean hasTablet;
+    private boolean hasLaptop;
+    private boolean hasAi;
+    //보유 개수
+    private int phoneCnt;
+    private int tabletCnt;
+    private int laptopCnt;
+    private int aiCnt;
+    //현재 보유 개수
+    private int currentPhoneCnt;
+    private int currentTabletCnt;
+    private int currentLaptopCnt;
+    private int currentAiCnt;
 
     public Student(int phoneCnt, int tabletCnt, int laptopCnt, int aiCnt) {
         if (phoneCnt > 0) {
@@ -52,6 +55,10 @@ public class Student {
             this.aiCnt = 0;
             this.currentAiCnt = 0;
         }
+    }
+
+    public int[] getDeivceNum() {
+        return new int[] {phoneCnt, tabletCnt, laptopCnt, aiCnt};
     }
 
     public int[] getCurrentDeviceNum() {
