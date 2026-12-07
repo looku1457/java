@@ -5,6 +5,13 @@ public class Manager {
     private int totalLaptopCnt = 0;
     private int totalAiCnt = 0;
 
+    public void setTotalDevice(int phone, int tablet, int laptop, int ai) {
+        totalPhoneCnt = phone;
+        totalTabletCnt = tablet;
+        totalLaptopCnt = laptop;
+        totalAiCnt = ai;
+    }
+
     public void giveAsset(Student student) {
         int[] studentsAssets = student.getDeivceNum();
         int phoneCnt = studentsAssets[0];
