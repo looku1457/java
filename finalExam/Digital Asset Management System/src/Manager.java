@@ -6,10 +6,10 @@ public class Manager {
     private int totalAiCnt = 0;
 
     public void setTotalDevice(int phone, int tablet, int laptop, int ai) {
-        totalPhoneCnt = phone;
-        totalTabletCnt = tablet;
-        totalLaptopCnt = laptop;
-        totalAiCnt = ai;
+        totalPhoneCnt += phone;
+        totalTabletCnt += tablet;
+        totalLaptopCnt += laptop;
+        totalAiCnt += ai;
     }
 
     public void giveAsset(Student student) {
