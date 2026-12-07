@@ -15,6 +15,9 @@ public class Student {
     private int currentLaptopCnt;
     private int currentAiCnt;
 
+    private boolean studying = false;
+    private boolean done = false;
+
     public Student(int phoneCnt, int tabletCnt, int laptopCnt, int aiCnt) {
         if (phoneCnt > 0) {
             this.hasPhone = true;
@@ -73,11 +76,12 @@ public class Student {
     }
 
     public void startStudy() {
-
+        studying = true;
     }
 
-    public void stopStudy() {
-
+    public void endStudy() {
+        studying = false;
+        done = true;
     }
 
 }
