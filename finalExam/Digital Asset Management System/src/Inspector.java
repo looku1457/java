@@ -15,4 +15,12 @@ public class Inspector {
         totalLaptopCnt += devices[2];
         totalAiCnt += devices[3];
     }
+
+    public void giveAssetToManager(Manager manager) {
+        manager.setTotalDevice(totalPhoneCnt, totalTabletCnt, totalLaptopCnt, totalAiCnt);
+        totalPhoneCnt = 0;
+        totalTabletCnt = 0;
+        totalLaptopCnt = 0;
+        totalAiCnt = 0;
+    }
 }
