@@ -14,8 +14,10 @@ public class Manager {
 
         //디지털 자산 돌려주기
 
-        //시험 중 판단 코드 작성해야함.
-
-        student.setCurrentDeviceNum(-phoneCnt, -tabletCnt, -laptopCnt, -aiCnt);
-    }
+        if (student.done == true) {
+            student.setCurrentDeviceNum(-phoneCnt, -tabletCnt, -laptopCnt, -aiCnt);
+        } else {
+            System.out.println("[매니저] 소지품을 줄 수 없습니다.");
+        }
+}
 }
