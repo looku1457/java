@@ -20,11 +20,11 @@ public class Manager {
         int aiCnt = studentsAssets[3];
 
         //디지털 자산 돌려주기
-
         if (student.done == true) {
+            System.out.println("[매니저] 자산을 돌려줍니다.");
             student.setCurrentDeviceNum(-phoneCnt, -tabletCnt, -laptopCnt, -aiCnt);
         } else {
-            System.out.println("[매니저] 소지품을 줄 수 없습니다.");
+            System.out.println("[매니저] 학생은 시험 중 입니다.");
         }
 }
 }

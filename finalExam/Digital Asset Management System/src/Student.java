@@ -16,7 +16,7 @@ public class Student {
     private int currentAiCnt;
 
     private boolean studying = false;
-    private boolean done = false;
+    public boolean done = false;
 
     public Student(int phoneCnt, int tabletCnt, int laptopCnt, int aiCnt) {
         if (phoneCnt > 0) {
@@ -76,10 +76,12 @@ public class Student {
     }
 
     public void startStudy() {
+        System.out.println("[학생] 시험을 시작합니다.");
         studying = true;
     }
 
     public void endStudy() {
+        System.out.println("[학생] 시험을 종료합니다.");
         studying = false;
         done = true;
     }
